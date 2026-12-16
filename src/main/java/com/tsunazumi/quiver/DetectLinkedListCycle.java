@@ -3,8 +3,6 @@ package com.tsunazumi.quiver;
 import com.tsunazumi.structures.ListNode;
 import com.tsunazumi.structures.SinglyLinkedList;
 
-import java.util.HashSet;
-import java.util.Set;
 
 public class DetectLinkedListCycle {
   public static void main(String[] args) {

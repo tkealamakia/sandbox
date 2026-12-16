@@ -1,14 +1,12 @@
 package com.tsunazumi.quiver;
 
-import java.util.ArrayList;
 import java.util.HashMap;
-import java.util.List;
 import java.util.Map;
 
 public class AreAnagrams {
   public static void main(String[] args) {
     String str1 = "listen";
-    String str2 = "silent";
+    String str2 = "silentt";
     boolean result = areAnagrams(str1, str2);
     System.out.println(result);
   }
